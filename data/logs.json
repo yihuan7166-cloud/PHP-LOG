@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2024-06-01",
+    "venue_id": "A1",
+    "venue_name": "主展馆",
+    "ticket_no": "TCK-001",
+    "submitted_at": "2024-06-01 09:10:00"
+  },
+  {
+    "date": "2024-06-01",
+    "venue_id": "A2",
+    "venue_name": "艺术长廊",
+    "ticket_no": "TCK-002",
+    "submitted_at": "2024-06-01 09:30:00"
+  },
+  {
+    "date": "2024-06-01",
+    "venue_id": "A1",
+    "venue_name": "主展馆",
+    "ticket_no": "TCK-003",
+    "submitted_at": "2024-06-01 10:05:00"
+  },
+  {
+    "date": "2024-06-01",
+    "venue_id": "B1",
+    "venue_name": "互动空间",
+    "ticket_no": "TCK-001",
+    "submitted_at": "2024-06-01 10:40:00"
+  },
+  {
+    "date": "2024-06-02",
+    "venue_id": "A2",
+    "venue_name": "艺术长廊",
+    "ticket_no": "TCK-004",
+    "submitted_at": "2024-06-02 08:55:00"
+  },
+  {
+    "date": "2024-06-02",
+    "venue_id": "B1",
+    "venue_name": "互动空间",
+    "ticket_no": "TCK-005",
+    "submitted_at": "2024-06-02 09:15:00"
+  },
+  {
+    "date": "2024-06-02",
+    "venue_id": "C1",
+    "venue_name": "数字剧场",
+    "ticket_no": "TCK-002",
+    "submitted_at": "2024-06-02 10:20:00"
+  },
+  {
+    "date": "2024-06-03",
+    "venue_id": "C1",
+    "venue_name": "数字剧场",
+    "ticket_no": "TCK-006",
+    "submitted_at": "2024-06-03 11:00:00"
+  },
+  {
+    "date": "2024-06-03",
+    "venue_id": "D1",
+    "venue_name": "创客工坊",
+    "ticket_no": "TCK-007",
+    "submitted_at": "2024-06-03 11:20:00"
+  },
+  {
+    "date": "2024-06-03",
+    "venue_id": "A1",
+    "venue_name": "主展馆",
+    "ticket_no": "TCK-002",
+    "submitted_at": "2024-06-03 13:05:00"
+  },
+  {
+    "date": "2024-06-04",
+    "venue_id": "B1",
+    "venue_name": "互动空间",
+    "ticket_no": "TCK-008",
+    "submitted_at": "2024-06-04 09:45:00"
+  },
+  {
+    "date": "2024-06-04",
+    "venue_id": "D1",
+    "venue_name": "创客工坊",
+    "ticket_no": "TCK-009",
+    "submitted_at": "2024-06-04 10:05:00"
+  }
+]
